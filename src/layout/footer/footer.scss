@@ -1,0 +1,20 @@
+.app-footer {
+  width: 100%;
+  background: #222;
+  color: #ccc;
+  padding: 14px 20px;
+  font-size: 14px;
+  border-top: 1px solid #333;
+  position: sticky;
+  bottom: 0;
+
+  .footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    .right {
+      opacity: 0.7;
+    }
+  }
+}

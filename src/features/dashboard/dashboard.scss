@@ -1,0 +1,36 @@
+.dashboard {
+  padding: 20px;
+
+  h2 {
+    margin-bottom: 20px;
+  }
+
+  .empty-state {
+    color: #999;
+    font-style: italic;
+  }
+
+  .list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    .list-item {
+      padding: 12px;
+      background: #f4f4f4;
+      border-radius: 6px;
+      border: 1px solid #ddd;
+
+      h3 {
+        margin: 0 0 4px 0;
+        font-size: 16px;
+        font-weight: 600;
+      }
+
+      p {
+        margin: 0;
+        font-size: 14px;
+      }
+    }
+  }
+}

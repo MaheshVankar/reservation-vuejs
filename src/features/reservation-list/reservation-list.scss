@@ -1,0 +1,53 @@
+.reservation-list {
+  padding: 20px;
+
+  h2 {
+    margin-bottom: 20px;
+  }
+
+  .loading {
+    color: #777;
+    font-style: italic;
+  }
+
+  .error {
+    color: red;
+    margin-bottom: 12px;
+    font-weight: bold;
+  }
+
+  .reservation-table {
+    width: 100%;
+    border-collapse: collapse;
+
+    th, td {
+      padding: 10px;
+      border: 1px solid #ddd;
+      text-align: left;
+    }
+
+    th {
+      background: #f2f2f2;
+      font-weight: 600;
+    }
+
+    tr:nth-child(even) {
+      background: #fafafa;
+    }
+
+    .approved {
+      color: green;
+      font-weight: bold;
+    }
+
+    .pending {
+      color: orange;
+      font-weight: bold;
+    }
+
+    .rejected {
+      color: red;
+      font-weight: bold;
+    }
+  }
+}

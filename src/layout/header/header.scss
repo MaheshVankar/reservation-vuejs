@@ -1,0 +1,46 @@
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 20px;
+  background: #222;
+  color: white;
+
+  .left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    .menu-btn {
+      background: transparent;
+      border: none;
+      color: white;
+      font-size: 22px;
+      cursor: pointer;
+
+      &:hover {
+        opacity: 0.7;
+      }
+    }
+
+    .title {
+      font-size: 20px;
+      font-weight: 600;
+    }
+  }
+
+  .right {
+    display: flex;
+    gap: 20px;
+
+    .nav-link {
+      color: white;
+      text-decoration: none;
+      font-size: 15px;
+
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+}

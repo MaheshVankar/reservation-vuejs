@@ -1,0 +1,61 @@
+.availability-calendar {
+  max-width: 700px;
+  margin: auto;
+
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+
+    button {
+      background: #222;
+      color: #fff;
+      border: none;
+      padding: 6px 10px;
+      cursor: pointer;
+      border-radius: 4px;
+
+      &:hover {
+        opacity: 0.8;
+      }
+    }
+
+    h2 {
+      margin: 0;
+      font-size: 22px;
+      font-weight: 600;
+    }
+  }
+
+  .calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 6px;
+  }
+
+  .day-name {
+    text-align: center;
+    font-weight: bold;
+    padding: 10px 0;
+    background: #f0f0f0;
+  }
+
+  .day {
+    text-align: center;
+    padding: 12px 0;
+    border-radius: 6px;
+    font-size: 16px;
+    border: 1px solid #ddd;
+  }
+
+  .available {
+    background: #c6f6c6;
+    border-color: #7ac47a;
+  }
+
+  .booked {
+    background: #ffcaca;
+    border-color: #ff6b6b;
+  }
+}
